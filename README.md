@@ -4,7 +4,7 @@ Code and charts for a blog post on how many people apply to entry-level federal 
 filled. Entry level here means professional or administrative jobs that start at GS-5 or GS-7.
 
 `analysis/post_numbers.ipynb` computes every number and chart in the post. It fills in `drafts/post_template.md` to
-write the draft (`drafts/entry_post_draft_v14.md`), and stops with an error if the template has a number the notebook
+write the draft (`drafts/entry_post_draft_v15.md`), and stops with an error if the template has a number the notebook
 didn't compute. Its last cell recounts the main numbers a second way, in SQL. `analysis/lib.py` loads and tags the data.
 
 To change the post, edit the template and rerun the notebook.
